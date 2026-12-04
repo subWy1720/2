@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "watchoutbro",
+  "version": "${version}",
+  "name": "watchoutbro",
+  "description": "Shows a warning overlay on your screen when a Creeper is nearby.",
+  "authors": ["Autumnly"],
+  "contact": { "homepage": "https://www.curseforge.com/minecraft/mc-mods/watch-out-bro" },
+  "license": "Not specified",
+  "icon": "assets/watchoutbro/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.mcreator.watchoutbro.WatchoutbroClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
